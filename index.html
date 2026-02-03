@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OrderFood - Restaurant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#order" class="nav-link">Order</a></li>
+          <li><a href="#food" class="nav-link">Food</a></li>
+          <li><a href="#restaurant" class="nav-link">Restaurant</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">LOREM IPSUM</h1>
+          <p class="hero-text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus id
+            est vitae dolor rhoncus tristique. Maecenas metus quam, rhoncus
+            euismod lorem in, sollicitudin vestibulum nunc. Donec posuere
+            pellentesque sapien et consectetur non faucibus purus. Quisque
+            congue sem nec justo mollis, in finibus orci et posuere. Sed
+            pulvinar, metus ac porta varius.
+          </p>
+          <button class="cta-button">Click Me</button>
+        </div>
+        <div class="hero-image">
+          <img
+            src="images/pexels-robin-stickel-70497.jpg"
+            alt="Delicious burger with fries"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery">
+      <div class="gallery-container">
+        <div class="gallery-grid">
+          <div class="gallery-item img1">
+            <img src="images/pexels-rachel-claire-6752433.jpg" alt="" />
+          </div>
+
+          <div class="gallery-item img2">
+            <img src="images/pexels-mister-mister-3434523.jpg" alt="" />
+          </div>
+
+          <div class="gallery-item img3">
+            <img src="images/pexels-eva-bronzini-6141651.jpg" alt="" />
+          </div>
+        </div>
+
+        <div class="gallery-cta">
+          <div class="cta-box">
+            <p class="cta-label">LOREM IPSUM</p>
+            <h2 class="cta-title">LOREM IPSUM<br />SET ADEMIR</h2>
+            <a href="#" class="cta-link">
+              Click <span class="arrow">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const hamburger = document.querySelector(".hamburger");
+      const navMenu = document.querySelector(".nav-menu");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+
+      document.querySelectorAll(".nav-link").forEach((link) => {
+        link.addEventListener("click", () => {
+          hamburger.classList.remove("active");
+          navMenu.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
